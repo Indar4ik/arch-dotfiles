@@ -54,7 +54,8 @@ hl.bind("SUPER + mouse:273",        hl.dsp.window.resize(), { mouse = true })   
 for key, dir in pairs({ H = "left", L = "right", K = "up", J = "down" }) do
     hl.bind("SUPER + " .. key, layouts.bind({
         dwindle   = hl.dsp.focus({ direction = dir }),
-        scrolling = hl.dsp.layout("focus " .. dir)
+        scrolling = hl.dsp.layout("focus " .. dir),
+        master    = hl.dsp.focus({ direction = dir }),
     }),
     {
         repeating = true,
@@ -63,6 +64,7 @@ for key, dir in pairs({ H = "left", L = "right", K = "up", J = "down" }) do
     hl.bind("SUPER + SHIFT + " .. key, layouts.bind({
         dwindle   = hl.dsp.window.move({ direction = dir }),
         scrolling = hl.dsp.window.move({ direction = dir }),
+        master    = hl.dsp.window.move({ direction = dir }),
     }),
     {
         repeating = true,
@@ -120,3 +122,4 @@ hl.bind("SUPER + SHIFT + left",        hl.dsp.window.move({ workspace = "-1" }),
 hl.bind("SUPER + SHIFT + right",       hl.dsp.window.move({ workspace = "+1" }), { submap_universal = true})               -- Окно на следующий
 
 hl.bind("SUPER + F2", decorations.toggle)
+-- hl.bind("SUPER + F3", hl.dsp.exec_cmd("hyprctl plugin list | grep -q hyprbars && hyprpm disable hyprbars || hyprpm enable hyprbars"))

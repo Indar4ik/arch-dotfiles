@@ -9,23 +9,11 @@ nnoremap <C-y> "+y
 vnoremap <C-y> "+y
 
 " Сочетание клавиш для отключения подсветки поиска
-nnoremap <Esc> :nohlsearch<CR>
-
-" Отключение стрелок для навигации
-"noremap <Up> <NOP>
-"noremap <Down> <NOP>
-"noremap <Left> <NOP>
-"noremap <Right> <NOP>
-
-"noremap! <Up> <NOP>
-"noremap! <Down> <NOP>
-"noremap! <Left> <NOP>
-"noremap! <Right> <NOP>
+nnoremap <C-l> :nohlsearch<CR>
 
 " Прокрутка + центрирование
 nnoremap <C-D> <C-D>zz
 nnoremap <C-U> <C-U>zz
-
 
 " ===========================
 " Основные настройки

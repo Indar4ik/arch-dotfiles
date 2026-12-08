@@ -17,9 +17,9 @@ alias ls='ls --color=auto -h'
 alias grep='grep --color=auto'
 alias dir='dir --color=auto'
 
-alias l="ls -CFAl"
-alias la="ls -A"
-alias ll="ls -l"
+alias l='ls -CFAl'
+alias la='ls -A'
+alias ll='ls -l'
 
 #alias -='cd -'
 alias ..='cd ..'
@@ -260,12 +260,11 @@ alias make='make -j`nproc`'
 alias md='mkdir -p'
 alias mirrors='sudo cachyos-rate-mirrors'
 alias n=ninja
-alias ninja='ninja -j`nproc`'
+alias ninja='ninja -j$(nproc)'
 alias orph='paru -Qtdq'
 alias rd=rmdir
 alias rip='expac --timefmt='\''%Y-%m-%d %T'\'' '\''%l\t%n %v'\'' | sort | tail -200 | nl'
-alias rmpkg='sudo pacman -Rsn'
-alias run-help=man
+alias rmpkg='sudo pacman -Rns'
 alias update='$CONFIG_DIR/hypr/scripts/update.sh'
 alias unlockme='faillock --user $(whoami) --reset'
 alias du='du -h'
