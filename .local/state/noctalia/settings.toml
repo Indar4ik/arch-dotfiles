@@ -181,7 +181,7 @@ widget_order = [
 
 [dock]
 auto_hide = true
-background_opacity = 0.6999999843537807
+background_opacity = 0.6499999854713678
 
 [hooks]
 started = "noctalia msg caffeine-enable"
@@ -197,7 +197,6 @@ blur_intensity = 0.29999999329447746
 blurred_desktop = true
 fingerprint = false
 tint_intensity = 0.15
-transition_duration = 1000
 
 [lockscreen_widgets]
 enabled = true
@@ -386,6 +385,7 @@ clipboard_history_max_entries = 512
 password_style = "random"
 polkit_agent = true
 settings_show_advanced = true
+settings_window_translucent = true
 
     [shell.launcher.providers.calculator]
     prefix = "calc"
@@ -441,7 +441,7 @@ source = "builtin"
 wallpaper_scheme = "m3-tonal-spot"
 
     [theme.templates]
-    builtin_ids = [ "alacritty", "btop", "cava", "gtk3", "gtk4", "hyprland", "kcolorscheme", "kitty", "niri", "qt" ]
+    builtin_ids = [ "alacritty", "btop", "cava", "gtk3", "gtk4", "hyprland", "kcolorscheme", "kitty", "luciole", "niri", "qt" ]
     community_ids = [ "discord", "prismlauncher", "steam", "rofi", "zathura", "hyprtoolkit", "bat", "fzf", "lazygit", "yazi" ]
 
 [wallpaper]

@@ -5,6 +5,6 @@ return {
     scripts = "${XDG_CONFIG_HOME:-$HOME/.config}/hypr/scripts/",
     terminal = "kitty",
     terminal1 = "alacritty",
-    fileManager = "thunar",
+    fileManager = "luciole",
     ipc = "noctalia msg "
 }

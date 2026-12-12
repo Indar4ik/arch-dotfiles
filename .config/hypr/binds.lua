@@ -6,7 +6,7 @@ local layouts = require("functions.layouts")
 -- 1. Базовые программы
 hl.bind("SUPER + RETURN",           hl.dsp.exec_cmd(v.terminal))                -- Kitty
 hl.bind("SUPER + SHIFT + RETURN",   hl.dsp.exec_cmd(v.terminal1))               -- Alacritty
-hl.bind("SUPER + CONTROL + RETURN", hl.dsp.exec_cmd(v.fileManager))             -- Thunar
+hl.bind("SUPER + CONTROL + RETURN", hl.dsp.exec_cmd(v.fileManager))             -- Luciole
 hl.bind("SUPER + W",                hl.dsp.exec_cmd("firefox"))                 -- Firefox
 
 -- 2. Хоткеи оболочки
