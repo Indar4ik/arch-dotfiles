@@ -237,6 +237,7 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = false
         show_media = true
+        show_media_controls = true
         show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = false
@@ -265,6 +266,7 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
         show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
@@ -411,26 +413,33 @@ settings_window_translucent = true
     freeze_screen = true
 
     [[shell.session.actions]]
+    action = "lock"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "1"
+    variant = "default"
+
+    [[shell.session.actions]]
     action = "lock_and_suspend"
     countdown_seconds = 0.0
     enabled = true
     glyph = "moon-stars"
     label = "Сон"
-    shortcut = "1"
+    shortcut = "2"
     variant = "default"
 
     [[shell.session.actions]]
     action = "reboot"
     countdown_seconds = 0.0
     enabled = true
-    shortcut = "2"
+    shortcut = "3"
     variant = "default"
 
     [[shell.session.actions]]
     action = "shutdown"
     countdown_seconds = 0.0
     enabled = true
-    shortcut = "3"
+    shortcut = "4"
     variant = "destructive"
 
 [theme]
