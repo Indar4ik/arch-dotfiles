@@ -335,9 +335,6 @@ widget_order = [
         font_family = "JetBrainsMono Nerd Font"
         shadow = false
 
-[nightlight]
-enabled = true
-
 [notification]
 background_opacity = 0.5999999865889549
 layer = "overlay"

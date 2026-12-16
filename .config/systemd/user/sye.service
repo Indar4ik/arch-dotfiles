@@ -1,0 +1,11 @@
+[Unit]
+Description=Save your eyes timer
+After=graphical-session.target
+
+[Service]
+ExecStart=%h/.local/bin/sye.sh
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

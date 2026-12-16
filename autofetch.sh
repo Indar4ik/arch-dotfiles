@@ -1,6 +1,7 @@
 CONFIG_DIR="${XDG_CONFIG_HOME:-$HOME/.config}"
 STATE_DIR="${XDG_STATE_HOME:-$HOME/.local/state}"
 
+cp -r $CONFIG_DIR/systemd .config/
 cp -r $CONFIG_DIR/hypr .config/
 cp -r $CONFIG_DIR/niri .config/
 cp -r $CONFIG_DIR/nvim .config/
